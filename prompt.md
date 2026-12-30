@@ -1,0 +1,3 @@
+generate a program that takes input of email and password, validates email using regex and hashes password using bcrypt and also make sure implement rate limiting logic to  counter brute force attacks.
+returns appropriate error messages for invalid inputs.
+follows pep-8 style guidelines and includes comprehensive docstring and also handles exceptions gracefully with try and catch. make sure that all the logic is implemented in  the same program and also the output showcases the logic implemented .for example if password hashing is implementd make sure to showcase it. the program must contain the interface as well as logic.
